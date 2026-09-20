@@ -118,3 +118,32 @@ docker run -v ~/.kube/config:/root/.kube/config:ro mcp-server-kubernetes
 ## License
 
 MIT
+
+<!-- project-structure -->
+## Project structure
+
+```text
+├── docs/
+│   └── architecture.html
+├── src/
+│   ├── tools/
+│   ├── index.ts
+│   └── kube.ts
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+├── CHANGELOG.md
+├── CODEOWNERS
+├── CONTRIBUTING.md
+├── Dockerfile
+├── LICENSE
+├── README.md
+├── SECURITY.md
+├── package.json
+└── tsconfig.json
+```
+
+<!-- architecture -->
+## Architecture
+
+![Architecture diagram](docs/architecture.svg)
